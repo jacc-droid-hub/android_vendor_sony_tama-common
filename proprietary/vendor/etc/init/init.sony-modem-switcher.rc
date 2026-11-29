@@ -5,16 +5,16 @@
 on boot
     start modem_switcher
 
-on property:persist.somc.cust.modem0.debug=*
+on property:persist.vendor.somc.sim0.debug=*
    start modem_switcher
 
-on property:persist.somc.cust.modem1.debug=*
+on property:persist.vendor.somc.sim1.debug=*
    start modem_switcher
 
-on property:persist.somc.cust.modem0=*
+on property:persist.vendor.somc.sim0=*
    start modem_switcher
 
-on property:persist.somc.cust.modem1=*
+on property:persist.vendor.somc.sim1=*
    start modem_switcher
 
 on property:somc.cust.copy_mcfg_file=1
