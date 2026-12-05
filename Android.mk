@@ -16,6 +16,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifneq ($(filter akari xz2c akatsuki,$(TARGET_DEVICE)),)
+ifneq ($(filter akari apollo akatsuki,$(TARGET_DEVICE)),)
 
 endif
